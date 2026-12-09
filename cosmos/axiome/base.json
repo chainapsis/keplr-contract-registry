@@ -1,5 +1,5 @@
 {
-  "chainId": "axiome-1",
+  "chainId": "axiome-3",
   "rest": "https://axm-lcd.trickle.pro",
   "bech32PrefixAccAddr": "axm"
 }
